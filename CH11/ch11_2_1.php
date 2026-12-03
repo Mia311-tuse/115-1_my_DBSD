@@ -3,18 +3,19 @@ require("about_me.php");
 echo "W013-EX02" . "<br/><HR>";
 
 $link =
-    mysqli_connect("localhost", "root", "", "myschool_C113181127")
+    mysqli_connect("localhost", "root", "", "myschool_c113181127")
     or die("failed to connect to MySQL database!</br>");
 
 echo "Connected database successfully!</br>";
 
-$sql = "SELECT * FROM students";
+$sql = "SELECT * FROM student";
 echo "SQL query string $sql <br/>";
 
 if ($result = mysqli_query($link, $sql)) {
-    echo "student data:<br/>";
+    echo "Student data:<br/>";
+
     while ($row = mysqli_fetch_assoc($result)) {
-        echo $row["sno"] . "-" . $row["Name"] . "</br>";
+        echo $row["sno"] . "-" . $row["name"] . "</br>";
     }
     mysqli_free_result($result);
 }
