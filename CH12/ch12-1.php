@@ -10,7 +10,7 @@ if (isset($_POST["Query"])) {
     // 開啟MySQL的資料庫連接
     $link = new mysqli("localhost", "root", "")
         or die("無法開啟MySQL資料庫連接!<br/>");
-    mysqli_select_db($link, "myschool_c113181127");  // 選擇myschool資料庫
+    mysqli_select_db($link, "myschool");  // 選擇myschool資料庫
     // 執行SQL查詢
     $result = @mysqli_query($link, $sql);
     if (mysqli_errno($link) != 0) {
