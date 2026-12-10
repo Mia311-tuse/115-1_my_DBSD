@@ -1,6 +1,6 @@
 <?php
 require("about_me.php");
-echo "W13 EX01<br/>";
+echo "W14 EX01<br/>";
 echo "<HR>";
 
 if (isset($_POST["Query"])) {
